@@ -1,0 +1,17 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
+remappings = [
+    "@openzeppelin/=lib/openzeppelin-contracts/contracts/"
+]
+
+[rpc_endpoints]
+abstractTestnet = "INSERT_URL_HERE"
+abstractMainnet = "INSERT_URL_HERE"
+
+[etherscan]
+abstractTestnet  = { chain = "11124", url = "https://api-sepolia.abscan.org/api",key = "INSERT_KEY_HERE" }
+abstractMainnet  = { chain = "2741", url = "https://api.abscan.org/api",key = "INSERT_KEY_HERE" }
